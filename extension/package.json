@@ -1,0 +1,27 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "coffee",
+  "title": "Coffee",
+  "description": "Keep your Mac awake with a dynamic menu bar icon when active.",
+  "icon": "icon.png",
+  "author": "jurgen",
+  "categories": [
+    "System"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "toggle",
+      "title": "Toggle Coffee",
+      "description": "Toggle keep awake and show/hide menu bar icon",
+      "mode": "no-view"
+    },
+    {
+      "name": "status",
+      "title": "Coffee Status",
+      "description": "Check current coffee status",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local state & caches
+.state/
+*.log
+module-cache/
+Coffee.iconset/
